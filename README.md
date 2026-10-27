@@ -4,19 +4,19 @@ A collection of machine learning projects completed as part of the Arch Technolo
 
 ## Projects
 
-| # | Project | Type | Key Techniques |
-|---|---|---|---|
-| 01 | Email Spam Classification | Classification | Text Preprocessing, TF-IDF, Machine Learning |
-| 02 | MNIST Digit Recognition | Classification | Image Preprocessing, Digit Recognition |
-| 03 | Housing Price Prediction | Regression | Data Cleaning, Feature Encoding, Linear Regression |
-| 04 | Iris Flower Classification | Classification | Feature Scaling, K-Nearest Neighbors (KNN), Model Evaluation |
+| # | Project | Type | Key Techniques | Dataset |
+|---|---|---|---|---|
+| 01 | Email Spam Classification | Classification | Text Preprocessing, TF-IDF, Machine Learning | [Kaggle](https://www.kaggle.com/datasets/yashpaloswal/spamham-email-classification-nlp) |
+| 02 | MNIST Digit Recognition | Classification | Image Preprocessing, Digit Recognition | [Kaggle](https://www.kaggle.com/competitions/digit-recognizer/data) |
+| 03 | Housing Price Prediction | Regression | Data Cleaning, Feature Encoding, Linear Regression | [Kaggle](https://www.kaggle.com/datasets/camnugent/california-housing-prices) |
+| 04 | Iris Flower Classification | Classification | Feature Scaling, K-Nearest Neighbors (KNN), Model Evaluation | [Kaggle](https://www.kaggle.com/datasets/uciml/iris) |
 
 ## Tech Stack
 
 - **Language:** Python
 - **Libraries:** Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn
 - **Environment:** Jupyter Notebook, Google Colab, VS Code
-- **Datasets:** Kaggle
+- **Dataset Source:** Kaggle
 
 ## Repository Structure
 
