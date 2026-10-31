@@ -41,6 +41,3 @@ Each project folder contains its corresponding notebook and any supporting files
 - Model evaluation using appropriate performance metrics
 - Data visualization
 
-## Author
-
-**Umair Zahid**
